@@ -257,7 +257,9 @@ export type Convenio = {
     | "Educación y actividades"
     | "Automotriz y trámites"
     | "Restaurantes y alimentos"
-    | "Hogar y servicios";
+    | "Hogar y servicios"
+    | "Moda y accesorios"
+    | "Seguros y previsión";
   resumen: string;
   descuento: string;
   contacto: string;
@@ -676,6 +678,84 @@ export const CONVENIOS_DETALLE: Convenio[] = [
     descuento: "20% de descuento en todos sus servicios",
     contacto: "WhatsApp 777 180 1440 · Facebook y TikTok: Visas Lic. Merino",
     imagen: "visas-lic-merino",
+  },
+  {
+    id: "coyote-st",
+    nombre: "Coyote ST · Artículos de piel premium",
+    categoria: "Moda y accesorios",
+    resumen:
+      "Chamarras, bolsas, carteras y cinturones de piel genuina. Beneficio exclusivo para las trabajadoras y trabajadores del Poder Judicial: presenta tu credencial sindical en tienda. Vigencia del 27 de noviembre de 2026 al 27 de enero de 2027. Los descuentos no son acumulables y aplican en tienda.",
+    descuento:
+      "10% de descuento por ser integrante del sindicato (pago con tarjeta o transferencia) o 15% de descuento pagando en efectivo",
+    contacto:
+      "Instagram @coyote_st · Boutiques en Plaza Encuentro Fortuna y en Valencia #50, Ciudad de México",
+    imagen: "coyote-st",
+  },
+  {
+    id: "seguros-monterrey-manuel-veytia",
+    nombre: "Seguros Monterrey New York Life · Manuel Veytia",
+    categoria: "Seguros y previsión",
+    resumen:
+      "Asesoría de seguros con Manuel Veytia, asesor de seguros: plan de retiro (PPR), planes de ahorro, seguro de vida, Vida Mujer, Segubeca, seguro de gastos médicos mayores, entre otros productos. Beneficio exclusivo para las personas afiliadas a la UNTPJ.",
+    descuento:
+      "10% de descuento en tu primer pago anual, semestral o trimestral, o 50% de descuento en tu primer pago mensual",
+    contacto: "Agenda tu asesoría al 55 4495 0442",
+    imagen: "seguros-monterrey-veytia",
+  },
+  {
+    id: "delicias-monny",
+    nombre: "Delicias Monny · Taquizas, buffet y barra de bebidas",
+    categoria: "Restaurantes y alimentos",
+    resumen:
+      "Taquizas, buffet y barra de bebidas para tu evento: buffet de guisados, de parrillada, de tostadas, de cabeza de res y de flautas, box lunch, servicio de tres tiempos, tornamesa de frutas y verduras con dorilocos, micheladas con cerveza de barril y coctelería de autor. Beneficio para trabajadores, personas afiliadas, fundadoras e invitadas de la UNTPJ: presenta tu credencial sindical y obtén tu descuento.",
+    descuento: "10% de descuento en cualquiera de sus paquetes y servicios",
+    contacto:
+      "WhatsApp 55 4053 2320 · Área de servicio: CDMX y Estado de México",
+    imagen: "delicias-monny",
+  },
+  {
+    id: "arboles-navidenos-douglas",
+    nombre: "Árboles navideños Douglas",
+    categoria: "Plantas y regalos",
+    resumen:
+      "Árbol natural Douglas de hasta 2 metros, incluye base. Precio regular de $1,750.00. Las entregas son en San Lázaro, en el edificio del Palacio de Justicia Federal, sede San Lázaro (puerta ubicada en Calzada Ignacio Zaragoza). Promoción válida hasta el 15 de diciembre, hasta agotar existencias.",
+    descuento:
+      "10% de descuento por ser integrante del sindicato ($1,575.00 pagando por transferencia) y 5% adicional por pago en efectivo ($1,496.25)",
+    contacto: "Informes y pedidos por WhatsApp 55 1648 4169",
+    imagen: "arboles-douglas",
+  },
+  {
+    id: "juguetes-german-velasquez-mijin",
+    nombre: "Germán Velasquez Mijin · Juguetes de construcción",
+    categoria: "Plantas y regalos",
+    resumen:
+      "Venta exclusiva de juguetes de construcción y modelos exclusivos, solo para personal del Poder Judicial de la Federación. Envíos nacionales en toda la República Mexicana. Visita los sábados de 9:00 am a 5:00 pm en Calle Enrico Martínez esquina Cuchilla de la Ciudadela (Metro Balderas).",
+    descuento:
+      "Hasta 30% de descuento y 3 meses sin intereses (precios especiales para empleados del PJF y sindicalizados)",
+    contacto:
+      "WhatsApp 55 6856 2023 · Instagram y Facebook: Germán Velasquez Mijin · TikTok @elmijinbrick",
+    imagen: "juguetes-mijin",
+  },
+  {
+    id: "j-garcia-lopez-plan-familiar",
+    nombre: "J. García López · Plan Familiar",
+    categoria: "Seguros y previsión",
+    resumen:
+      "Planes de previsión familiar del Grupo Funerario J. García López, con cobertura nacional, atención 24/7 y trámites incluidos, además de beneficios especiales para personas sindicalizadas. Promoción válida hasta el 20 de diciembre. Consulta términos y condiciones.",
+    descuento: "10% de descuento en todos sus planes de previsión familiar",
+    contacto: "Informes por WhatsApp 56 3658 8138",
+    imagen: "garcia-lopez-plan-familiar",
+  },
+  {
+    id: "medplus-asesoria-gastos-medicos",
+    nombre: "MedPlus · Asesoría en seguro de gastos médicos mayores",
+    categoria: "Salud y bienestar",
+    resumen:
+      "Beneficio exclusivo para las personas agremiadas: asesoría sin costo para el uso correcto de tu seguro de gastos médicos mayores. Incluye consultas de valoración sin costo, estudios y check ups, especialidades médicas, atención en hospitales premium y gestión de trámites.",
+    descuento:
+      "Asesoría sin costo para el uso correcto de tu seguro de gastos médicos mayores",
+    contacto: "Mishel Lupercio · 55 6801 5782",
+    imagen: "medplus",
   },
 ];
 

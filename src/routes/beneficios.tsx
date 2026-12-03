@@ -44,6 +44,13 @@ import imgRosasYOrquideas from "@/assets/convenio-rosas-y-orquideas.jpg";
 import imgCalixtos from "@/assets/convenio-calixtos.jpg";
 import imgSalferSeguroAuto from "@/assets/convenio-salfer-seguro-auto.jpg";
 import imgVisasLicMerino from "@/assets/convenio-visas-lic-merino.jpg";
+import imgCoyoteSt from "@/assets/convenio-coyote-st.jpg";
+import imgSegurosMonterrey from "@/assets/convenio-seguros-monterrey-veytia.jpg";
+import imgDeliciasMonny from "@/assets/convenio-delicias-monny.jpg";
+import imgArbolesDouglas from "@/assets/convenio-arboles-douglas.jpg";
+import imgJuguetesMijin from "@/assets/convenio-juguetes-mijin.jpg";
+import imgGarciaLopez from "@/assets/convenio-garcia-lopez-plan-familiar.jpg";
+import imgMedplus from "@/assets/convenio-medplus.jpg";
 import guiaEstudioImg from "@/assets/guia-de-estudio.jpg";
 import beneficiosHeroImg from "@/assets/beneficios-escritorio.jpg";
 
@@ -88,6 +95,13 @@ const IMAGENES: Record<string, string> = {
   calixtos: imgCalixtos,
   "salfer-seguro-auto": imgSalferSeguroAuto,
   "visas-lic-merino": imgVisasLicMerino,
+  "coyote-st": imgCoyoteSt,
+  "seguros-monterrey-veytia": imgSegurosMonterrey,
+  "delicias-monny": imgDeliciasMonny,
+  "arboles-douglas": imgArbolesDouglas,
+  "juguetes-mijin": imgJuguetesMijin,
+  "garcia-lopez-plan-familiar": imgGarciaLopez,
+  "medplus": imgMedplus,
 };
 
 export const Route = createFileRoute("/beneficios")({
