@@ -469,37 +469,6 @@ export const CONVENIOS_DETALLE: Convenio[] = [
     imagen: "checkup-ginecologico-basico",
   },
   {
-    id: "caramac-motors",
-    nombre: "Caramac Motors",
-    categoria: "Automotriz y trámites",
-    resumen:
-      "Mantenimiento preventivo y reparaciones correctivas para tu vehículo, con servicio de recolección y entrega sin costo dentro de Puebla y área conurbada. También comisión preferente si consignas tu auto en venta con ellos.",
-    descuento:
-      "10% de descuento en mano de obra · Recolección y entrega sin costo · 7.5% de comisión preferente en consignación de venta",
-    contacto: "222 516 3092 · Puebla y área conurbada · presenta tu credencial sindical",
-    imagen: "caramac-motors",
-  },
-  {
-    id: "terraza-cholula",
-    nombre: "Terraza Cholula · Bocado & Trago",
-    categoria: "Restaurantes y alimentos",
-    resumen:
-      "Restaurante y bar en Cholula, Puebla, con vista a la iglesia de los Remedios. También ofrecen servicios de catering y organización de eventos.",
-    descuento: "10% en consumo general · 10% en servicios de catering y organización de eventos",
-    contacto: "221 434 7571 · presenta tu credencial sindical",
-    imagen: "terraza-cholula",
-  },
-  {
-    id: "dafne-events",
-    nombre: "Dafne Events",
-    categoria: "Eventos",
-    resumen:
-      "Decoración y organización de eventos sociales: backdrops decorativos, pasteles personalizados, decoración con globos, renta de loza y mobiliario, mamparas y escenarios temáticos, montajes y centros de mesa.",
-    descuento: "10% de descuento sobre tu total global",
-    contacto: "Cel. 222 764 3109 · Instagram @dafne_events",
-    imagen: "dafne-events",
-  },
-  {
     id: "xpress-tintoreria",
     nombre: "Xpress · Planchado, Tintorería y Lavandería Premium",
     categoria: "Hogar y servicios",
@@ -559,17 +528,6 @@ export const CONVENIOS_DETALLE: Convenio[] = [
     contacto:
       "WhatsApp 222 327 2535 · 222 162 1892 · Av. Central 95B, Concepción Guadalupe, 72833 San Bernardino Tlaxcalancingo, Pue. (atrás del Restaurant Cabo San Lucas, por Palmas Plaza)",
     imagen: "moka-otono",
-  },
-  {
-    id: "moka-encerado-vainilla",
-    nombre: "MoKA Hair & Beauty Studio · Encerado de Vainilla",
-    categoria: "Belleza y spa",
-    resumen:
-      "Tratamiento para eliminar el frizz que mantiene tu cabello suave, brillante y manejable por hasta 3 a 4 meses, además de hidratar, nutrir y ayudar a reestructurar la fibra capilar. Precios según largo: corto $1,550, mediano $1,650, largo $1,750 y extra largo $1,850.",
-    descuento: "10% de descuento",
-    contacto:
-      "WhatsApp 222 327 2535 · 222 162 1892 · Av. Central 95B, Concepción Guadalupe, 72833 San Bernardino Tlaxcalancingo, Pue. (atrás del Restaurant Cabo San Lucas, por Palmas Plaza)",
-    imagen: "moka-encerado",
   },
   {
     id: "karel-del-angel-retrato-xv-bodas",
